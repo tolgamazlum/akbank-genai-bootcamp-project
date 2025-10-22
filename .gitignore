@@ -1,0 +1,18 @@
+# Python 
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+ 
+# Sanal ortamlar 
+venv/ 
+env/ 
+.venv/ 
+ 
+# API anahtarlarç 
+.env 
+ 
+# Veri dosyalarç 
+rag_system.pkl 
+*.pkl 
+*.pickle 
